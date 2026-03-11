@@ -6,3 +6,4 @@
 - [Done] Initialize package.json and dependencies
 - [Done] Set up Express app and basic middleware
 - [Done] Add generic error handling middleware
+- [Done] Configure Postgres database connection pool
