@@ -2,3 +2,4 @@
 
 - [Done] Setup initial blank project
 - [Done] Add docker-compose and environment templates
+- [Done] Add Dockerfile for Node.js app
