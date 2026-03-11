@@ -7,3 +7,4 @@
 - [Done] Set up Express app and basic middleware
 - [Done] Add generic error handling middleware
 - [Done] Configure Postgres database connection pool
+- [Done] Create database schema for users
