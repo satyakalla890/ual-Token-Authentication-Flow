@@ -4,3 +4,4 @@
 - [Done] Add docker-compose and environment templates
 - [Done] Add Dockerfile for Node.js app
 - [Done] Initialize package.json and dependencies
+- [Done] Set up Express app and basic middleware
