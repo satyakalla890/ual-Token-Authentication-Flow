@@ -11,3 +11,4 @@
 - [Done] Create database schema for refresh_tokens
 - [Done] Add SQL seed script for dummy user
 - [Done] Configure Redis connection for token blacklisting
+- [Done] Set up JWT environment variables
