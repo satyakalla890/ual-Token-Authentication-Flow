@@ -12,3 +12,4 @@
 - [Done] Add SQL seed script for dummy user
 - [Done] Configure Redis connection for token blacklisting
 - [Done] Set up JWT environment variables
+- [Done] Implement user registration logic
