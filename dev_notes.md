@@ -14,3 +14,4 @@
 - [Done] Set up JWT environment variables
 - [Done] Implement user registration logic
 - [Done] Add password hashing with bcrypt
+- [Done] Implement user login and token generation
