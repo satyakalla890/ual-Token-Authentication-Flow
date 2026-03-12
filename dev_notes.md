@@ -13,3 +13,4 @@
 - [Done] Configure Redis connection for token blacklisting
 - [Done] Set up JWT environment variables
 - [Done] Implement user registration logic
+- [Done] Add password hashing with bcrypt
