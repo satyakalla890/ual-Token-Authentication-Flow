@@ -9,3 +9,4 @@
 - [Done] Configure Postgres database connection pool
 - [Done] Create database schema for users
 - [Done] Create database schema for refresh_tokens
+- [Done] Add SQL seed script for dummy user
