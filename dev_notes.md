@@ -15,3 +15,4 @@
 - [Done] Implement user registration logic
 - [Done] Add password hashing with bcrypt
 - [Done] Implement user login and token generation
+- [Done] Add JWT secret keys handling
