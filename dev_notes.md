@@ -18,3 +18,4 @@
 - [Done] Add JWT secret keys handling
 - [Done] Implement token expiration parsing
 - [Done] Create auth middleware for protected routes
+- [Done] Configure Redis blacklist checking in middleware
