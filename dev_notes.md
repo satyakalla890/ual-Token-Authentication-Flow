@@ -21,3 +21,4 @@
 - [Done] Configure Redis blacklist checking in middleware
 - [Done] Implement token refresh logic
 - [Done] Add refresh token rotation handling
+- [Done] Implement session limit enforcement (max 5)
