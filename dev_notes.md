@@ -17,3 +17,4 @@
 - [Done] Implement user login and token generation
 - [Done] Add JWT secret keys handling
 - [Done] Implement token expiration parsing
+- [Done] Create auth middleware for protected routes
