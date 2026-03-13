@@ -20,3 +20,4 @@
 - [Done] Create auth middleware for protected routes
 - [Done] Configure Redis blacklist checking in middleware
 - [Done] Implement token refresh logic
+- [Done] Add refresh token rotation handling
