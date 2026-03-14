@@ -25,3 +25,4 @@
 - [Done] Implement token invalidation on logout
 - [Done] Add Redis token blacklisting on logout
 - [Done] Create /auth API route handlers
+- [Done] Create /articles protected route
