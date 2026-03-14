@@ -26,3 +26,4 @@
 - [Done] Add Redis token blacklisting on logout
 - [Done] Create /auth API route handlers
 - [Done] Create /articles protected route
+- [Done] Integrate auth routes with main app.js
