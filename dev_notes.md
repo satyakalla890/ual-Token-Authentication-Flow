@@ -27,3 +27,4 @@
 - [Done] Create /auth API route handlers
 - [Done] Create /articles protected route
 - [Done] Integrate auth routes with main app.js
+- [Done] Update healthcheck endpoint to verify DB and Redis statuses
