@@ -22,3 +22,4 @@
 - [Done] Implement token refresh logic
 - [Done] Add refresh token rotation handling
 - [Done] Implement session limit enforcement (max 5)
+- [Done] Implement token invalidation on logout
