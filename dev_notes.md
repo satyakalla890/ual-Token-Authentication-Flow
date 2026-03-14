@@ -24,3 +24,4 @@
 - [Done] Implement session limit enforcement (max 5)
 - [Done] Implement token invalidation on logout
 - [Done] Add Redis token blacklisting on logout
+- [Done] Create /auth API route handlers
