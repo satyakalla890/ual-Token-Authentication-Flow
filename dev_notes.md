@@ -29,3 +29,4 @@
 - [Done] Integrate auth routes with main app.js
 - [Done] Update healthcheck endpoint to verify DB and Redis statuses
 - [Done] Fix token parameter passing
+- [Done] Finalize app configurations
