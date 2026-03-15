@@ -26,6 +26,7 @@ function parseExpiration(expStr) {
 // Generate tokens
 function generateTokens(user) {
     const jti = crypto.randomUUID();
+    const refreshJti = crypto.randomUUID();
 
     const accessToken = jwt.sign(
         { sub: user.id, jti },
@@ -34,7 +35,7 @@ function generateTokens(user) {
     );
 
     const refreshToken = jwt.sign(
-        { sub: user.id },
+        { sub: user.id, jti: refreshJti },
         REFRESH_SECRET,
         { expiresIn: REFRESH_EXPIRATION }
     );
